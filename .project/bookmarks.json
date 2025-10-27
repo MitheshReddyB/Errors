@@ -1,0 +1,15 @@
+{
+  "Value": {
+    "Framework/Process.xaml": [
+      {
+        "IsEnabled": true,
+        "Annotation": null,
+        "Id": "7ae0b139-86cd-42b5-b321-d42dac218834",
+        "ActivityIdRef": "ExecuteQuery_3",
+        "ActivityId": "1.492",
+        "ActivityName": "Run query For Checking Data In CIA/GIP DB",
+        "IsTransient": false
+      }
+    ]
+  }
+}
